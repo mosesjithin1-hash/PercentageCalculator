@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Class 32</title>
+    <style>
+    body{
+    margin:0;
+    padding:0;
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20200703/pngtree-mathematics-education-calculator-ruler-hand-drawn-background-image_340649.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+div{
+    background-color:white;
+    padding:10px;
+    width:50%;
+
+}
+    </style>
+    </head>
+<body>
+<center>
+<h1> PERCENTAGE CALCULATOR</h1>
+<div>
+<input type="number" id="num1">
+<span> Is what percent of </span>
+<br><br>
+<input type="number" id="num2">
+<br><br>
+<button onclick="percentCalculator()"{}> Calculate</button>
+<p id="result"> </p>
+</div>
+</center>
+<script>
+function percentCalculator(){
+    let input1 = document.getElementById("num1").value;
+    let input2 = document.getElementById("num2").value;
+    let percentage = (input1/input2)*100;
+    document.getElementById("result").innerHTML = percentage + "%";
+}
+</script>
+</body>
+</html>
